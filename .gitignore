@@ -1,0 +1,26 @@
+# BitBake build output
+/tmp*/
+/cache/
+/downloads/
+/sstate-cache/
+/buildhistory/
+/workspace/
+
+# BitBake logs and runtime files
+bitbake*.log
+bitbake-cookerdaemon.log
+bitbake.lock
+bitbake.sock
+hashserve.sock
+pseudodone
+*.db-shm
+*.db-wal
+
+# Editor and Python leftovers
+*.swp
+*.swo
+*~
+*.orig
+*.rej
+__pycache__/
+*.pyc
